@@ -1,14 +1,14 @@
 {
- "generated": 1795898776,
- "duration_s": 62.6,
+ "generated": 1795986624,
+ "duration_s": 63.0,
  "aborted": false,
  "totals": {
-  "jobs": 33506,
-  "active": 12426,
+  "jobs": 33429,
+  "active": 12422,
   "shortlisted": 80
  },
- "sources_ok": 126,
- "sources_failed": 25,
+ "sources_ok": 127,
+ "sources_failed": 24,
  "sources": [
   {
    "source": "Google DeepMind (greenhouse)",
@@ -25,27 +25,6 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
   },
   {
-   "source": "Salesforce (workday)",
-   "kind": "ats",
-   "jobs": 0,
-   "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-  },
-  {
-   "source": "Workday (workday)",
-   "kind": "ats",
-   "jobs": 0,
-   "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs"
-  },
-  {
-   "source": "Micron (workday)",
-   "kind": "ats",
-   "jobs": 0,
-   "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs"
-  },
-  {
    "source": "PayPal (workday)",
    "kind": "ats",
    "jobs": 0,
@@ -53,11 +32,11 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
   },
   {
-   "source": "Analog Devices (workday)",
+   "source": "eBay (workday)",
    "kind": "ats",
    "jobs": 0,
    "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs"
   },
   {
    "source": "Cisco (workday)",
@@ -67,18 +46,25 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
   },
   {
-   "source": "Hewlett Packard Enterprise (workday)",
-   "kind": "ats",
-   "jobs": 0,
-   "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs"
-  },
-  {
    "source": "Autodesk (workday)",
    "kind": "ats",
    "jobs": 0,
    "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
+  },
+  {
+   "source": "Micron (workday)",
+   "kind": "ats",
+   "jobs": 0,
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs"
+  },
+  {
+   "source": "Analog Devices (workday)",
+   "kind": "ats",
+   "jobs": 0,
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs"
   },
   {
    "source": "KLA (workday)",
@@ -109,18 +95,18 @@
    "error": "EmptyPayload: 200 but no '' in https://api.lever.co/v0/postings/shieldai?mode=json"
   },
   {
-   "source": "Adobe (workday)",
+   "source": "Hewlett Packard Enterprise (workday)",
    "kind": "ats",
    "jobs": 0,
    "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs"
   },
   {
-   "source": "eBay (workday)",
+   "source": "Workday (workday)",
    "kind": "ats",
    "jobs": 0,
    "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs"
   },
   {
    "source": "Amplitude (greenhouse)",
@@ -165,18 +151,11 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers2/jobs"
   },
   {
-   "source": "RELX (workday)",
+   "source": "Salesforce (workday)",
    "kind": "ats",
    "jobs": 0,
    "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/relx/jobs"
-  },
-  {
-   "source": "Applied Materials (workday)",
-   "kind": "ats",
-   "jobs": 0,
-   "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
   },
   {
    "source": "Palo Alto Networks (workday)",
@@ -186,30 +165,44 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/panwexternalcareers/jobs"
   },
   {
+   "source": "Applied Materials (workday)",
+   "kind": "ats",
+   "jobs": 0,
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs"
+  },
+  {
+   "source": "RELX (workday)",
+   "kind": "ats",
+   "jobs": 0,
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/relx/jobs"
+  },
+  {
    "source": "Simplify New Grad",
    "kind": "aggregator",
-   "jobs": 18397,
+   "jobs": 18313,
    "ok": true,
    "error": ""
   },
   {
    "source": "Simplify Internships (Summer 2026)",
    "kind": "aggregator",
-   "jobs": 17750,
+   "jobs": 17682,
    "ok": true,
    "error": ""
   },
   {
    "source": "Simplify Internships (Summer 2027)",
    "kind": "aggregator",
-   "jobs": 17750,
+   "jobs": 17682,
    "ok": true,
    "error": ""
   },
   {
    "source": "Off-Season Internships (community)",
    "kind": "aggregator",
-   "jobs": 4418,
+   "jobs": 4421,
    "ok": true,
    "error": ""
   },
@@ -230,7 +223,7 @@
   {
    "source": "New Grad 2026 (community)",
    "kind": "aggregator",
-   "jobs": 2361,
+   "jobs": 2363,
    "ok": true,
    "error": ""
   },
@@ -244,7 +237,7 @@
   {
    "source": "OpenAI (ashby)",
    "kind": "ats",
-   "jobs": 876,
+   "jobs": 877,
    "ok": true,
    "error": ""
   },
@@ -279,7 +272,7 @@
   {
    "source": "Amazon ML/Science",
    "kind": "bigtech",
-   "jobs": 466,
+   "jobs": 464,
    "ok": true,
    "error": ""
   },
@@ -305,14 +298,14 @@
    "error": ""
   },
   {
-   "source": "Amazon Graduate",
+   "source": "Amazon University",
    "kind": "bigtech",
    "jobs": 400,
    "ok": true,
    "error": ""
   },
   {
-   "source": "Amazon University",
+   "source": "Amazon Graduate",
    "kind": "bigtech",
    "jobs": 400,
    "ok": true,
@@ -356,7 +349,7 @@
   {
    "source": "Waymo (greenhouse)",
    "kind": "ats",
-   "jobs": 354,
+   "jobs": 352,
    "ok": true,
    "error": ""
   },
@@ -382,6 +375,13 @@
    "error": ""
   },
   {
+   "source": "Samsara (greenhouse)",
+   "kind": "ats",
+   "jobs": 310,
+   "ok": true,
+   "error": ""
+  },
+  {
    "source": "Palantir (lever)",
    "kind": "ats",
    "jobs": 305,
@@ -392,13 +392,6 @@
    "source": "xAI (greenhouse)",
    "kind": "ats",
    "jobs": 300,
-   "ok": true,
-   "error": ""
-  },
-  {
-   "source": "Samsara (greenhouse)",
-   "kind": "ats",
-   "jobs": 297,
    "ok": true,
    "error": ""
   },
@@ -417,16 +410,16 @@
    "error": ""
   },
   {
-   "source": "Brex (greenhouse)",
+   "source": "Xometry (greenhouse)",
    "kind": "ats",
    "jobs": 266,
    "ok": true,
    "error": ""
   },
   {
-   "source": "Xometry (greenhouse)",
+   "source": "Brex (greenhouse)",
    "kind": "ats",
-   "jobs": 266,
+   "jobs": 262,
    "ok": true,
    "error": ""
   },
@@ -440,7 +433,7 @@
   {
    "source": "Coinbase (greenhouse)",
    "kind": "ats",
-   "jobs": 256,
+   "jobs": 257,
    "ok": true,
    "error": ""
   },
@@ -510,7 +503,7 @@
   {
    "source": "Pinterest (greenhouse)",
    "kind": "ats",
-   "jobs": 165,
+   "jobs": 164,
    "ok": true,
    "error": ""
   },
@@ -615,7 +608,7 @@
   {
    "source": "Cohere (ashby)",
    "kind": "ats",
-   "jobs": 121,
+   "jobs": 122,
    "ok": true,
    "error": ""
   },
@@ -643,7 +636,7 @@
   {
    "source": "ElevenLabs (ashby)",
    "kind": "ats",
-   "jobs": 109,
+   "jobs": 108,
    "ok": true,
    "error": ""
   },
@@ -690,13 +683,6 @@
    "error": ""
   },
   {
-   "source": "Planet Labs (greenhouse)",
-   "kind": "ats",
-   "jobs": 102,
-   "ok": true,
-   "error": ""
-  },
-  {
    "source": "Decagon (ashby)",
    "kind": "ats",
    "jobs": 101,
@@ -718,6 +704,13 @@
    "error": ""
   },
   {
+   "source": "Planet Labs (greenhouse)",
+   "kind": "ats",
+   "jobs": 99,
+   "ok": true,
+   "error": ""
+  },
+  {
    "source": "Spotify (lever)",
    "kind": "ats",
    "jobs": 98,
@@ -735,6 +728,13 @@
    "source": "SambaNova Systems (greenhouse)",
    "kind": "ats",
    "jobs": 90,
+   "ok": true,
+   "error": ""
+  },
+  {
+   "source": "Adobe (workday)",
+   "kind": "ats",
+   "jobs": 89,
    "ok": true,
    "error": ""
   },
@@ -767,14 +767,14 @@
    "error": ""
   },
   {
-   "source": "Gusto (greenhouse)",
+   "source": "Vercel (greenhouse)",
    "kind": "ats",
    "jobs": 85,
    "ok": true,
    "error": ""
   },
   {
-   "source": "Vercel (greenhouse)",
+   "source": "Gusto (greenhouse)",
    "kind": "ats",
    "jobs": 85,
    "ok": true,
